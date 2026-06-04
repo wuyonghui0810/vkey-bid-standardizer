@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.bak
+*.tmp1
+*.tmp2
+*.tmp3
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
